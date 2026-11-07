@@ -3,7 +3,7 @@
 [![CI Tests](https://img.shields.io/badge/tests-25%20passed-brightgreen.svg)](#test-suite)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](gateway_cpp/)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](gateway_python/)
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg)](docker-compose.yml)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg)](docker-compose.yml)   
 [![Protocol](https://img.shields.io/badge/Protocol-Modbus%20TCP%20%E2%86%92%20MQTT-orange.svg)](#protocol-translation)
 
 > An industrial-grade Edge Gateway that polls smart meters and RTUs over **Modbus TCP**, decodes raw binary holding registers into engineering units, runs local threshold evaluation with hysteresis anti-flapping, and publishes structured JSON telemetry to an **MQTT broker** with Last Will and Testament (LWT) and exponential reconnect backoff.
